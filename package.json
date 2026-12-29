@@ -46,7 +46,7 @@
 		"jest": "^30.0.0",
 		"jest-extended": "^7.0.0",
 		"prettier": "^3.3.0",
-		"prettier-plugin-sh": "^0.20.0",
+		"prettier-plugin-sh": "^0.21.0",
 		"release-it": "^21.0.0",
 		"ts-jest": "^29.1.0",
 		"ts-loader": "^9.4.4",
