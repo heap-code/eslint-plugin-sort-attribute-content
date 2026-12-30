@@ -24,7 +24,7 @@
 		"@typescript-eslint/parser": "^8.71.2",
 		"@typescript-eslint/rule-tester": "^8.71.2",
 		"@typescript-eslint/utils": "^8.71.2",
-		"cz-conventional-changelog": "^3.3.0",
+		"cz-conventional-changelog": "^6.0.0",
 		"eslint": "^10.13.0",
 		"eslint-config-prettier": "^10.1.8",
 		"eslint-doc-generator": "^3.7.1",
